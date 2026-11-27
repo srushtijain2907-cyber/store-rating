@@ -6,7 +6,8 @@ It uses Express.js, PostgreSQL and React (built with Vite). Login sessions use J
 
 ## Screenshots
 
-![Login](screenshots/login.png)
+<img width="975" height="464" alt="image" src="https://github.com/user-attachments/assets/30a2b1f4-6133-4eae-af92-a3968cf119bf" />
+
 ![Admin dashboard](screenshots/admin-dashboard.png)
 ![Stores list for a normal user](screenshots/user-stores.png)
 ![Rating dialog](screenshots/rating-dialog.png)
