@@ -1,0 +1,15 @@
+# Optional: spin up PostgreSQL without installing it locally ->  docker compose up -d
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: store-rating-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: store_rating
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:
