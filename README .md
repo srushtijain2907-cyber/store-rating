@@ -8,10 +8,15 @@ It uses Express.js, PostgreSQL and React (built with Vite). Login sessions use J
 
 <img width="975" height="464" alt="image" src="https://github.com/user-attachments/assets/30a2b1f4-6133-4eae-af92-a3968cf119bf" />
 
-![Admin dashboard](screenshots/admin-dashboard.png)
-![Stores list for a normal user](screenshots/user-stores.png)
-![Rating dialog](screenshots/rating-dialog.png)
-![Store owner dashboard](screenshots/owner-dashboard.png)
+<img width="975" height="491" alt="image" src="https://github.com/user-attachments/assets/d0b560d5-42cc-474e-94f6-059477600280" />
+
+<img width="975" height="488" alt="image" src="https://github.com/user-attachments/assets/a6cbce2b-5582-4f46-9a92-d5abb1f87269" />
+
+<img width="975" height="492" alt="image" src="https://github.com/user-attachments/assets/4dde4b8f-8da5-4f88-aefe-332da9b6af5c" />
+
+<img width="975" height="519" alt="image" src="https://github.com/user-attachments/assets/894060a5-a45f-4361-9776-319b7d7e57c0" />
+
+<img width="975" height="518" alt="image" src="https://github.com/user-attachments/assets/36bda68e-367b-4f01-bc00-d9c180937959" />
 
 ## What each role can do
 
